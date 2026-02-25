@@ -1,0 +1,74 @@
+// https://gitlab.gnome.org/GNOME/gtk/-/blob/gtk-3-24/gtk/theme/Adwaita/_colors-public.scss
+$fg-color: #{"@theme_fg_color"};
+$bg-color: #{"@theme_bg_color"};
+
+window#bar {
+  background: transparent;
+  color: #0c00eb;
+  font-weight: bold;
+
+  box {
+    background: transparent;
+    border-radius: 10px;
+    margin: 0px;
+  }
+
+  .grey-box {
+    background: #444444; 
+    color: #ffffff; 
+    padding: 2px 8px; 
+    border-radius: 6px;
+  }
+
+  .focused-wp {
+    background: #ff0000; 
+    color: #ffffff; 
+    padding: 2px 8px; 
+    border-radius: 6px;
+  }
+
+  .notch-icon {
+    background-image: url("resources/notchiphone-scaled.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    min-width: 14px;
+    min-height: 14px;
+  }
+  
+  centerbox {
+    background: #000000;
+    border-radius: 10px;
+    margin: 0px;
+  }
+
+  entry {
+    background-color: transparent;
+    color: #00cd00;
+    border-radius: 12px;
+    min-height: 0;
+    padding: 4px 8px; 
+    margin: 2px;
+  }
+  
+  button {
+    background: rgba(255,255,255,0.1);
+    color: rgba(176, 0, 167, 0.9);
+    border-radius: 12px;
+    margin: 2px;
+    min-height: 0;
+    padding: 4px 8px;
+    border-width: 1px;
+  }
+
+  #temps {
+    background: rgba(255,255,255,0.1);
+    color: rgba(255, 23, 209, 0.9);
+    border-radius: 12px;
+    margin: 2px;
+    min-height: 0;
+    padding: 4px 8px;
+    border-width: 2px;
+    border-color: #ffffff;
+  }
+}

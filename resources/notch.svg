@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="80" viewBox="0 0 400 80" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <!-- Mask: white = visible, black = transparent (cutout) -->
+    <mask id="bar-mask" maskUnits="userSpaceOnUse">
+      <!-- full rounded bar area -->
+      <rect x="0" y="12" width="400" height="56" rx="12" ry="12" fill="white" />
+      <!-- iPhone-style notch: wide U-shape whose top reaches y=0, with smooth curved upper corners -->
+      <!-- The notch path uses cubic curves to create the rounded outward corners touching the top edge -->
+      <path d="M120 12
+               C135 12 145 0 190 0
+               L210 0
+               C255 0 265 12 280 12
+               L280 68
+               L120 68 Z"
+            fill="black" />
+    </mask>
+  </defs>
+
+  <!-- Bar background with mask to cut out the notch -->
+  <rect x="0" y="12" width="400" height="56" rx="12" ry="12" fill="#111" opacity="0.95" mask="url(#bar-mask)" />
+
+  <!-- decorative subtle stroke around the notch top to improve legibility on varied backgrounds -->
+  <path d="M120 12 C135 12 145 0 190 0 L210 0 C255 0 265 12 280 12"
+        fill="none" stroke="#000" opacity="0.14" stroke-linejoin="round" stroke-linecap="round" />
+
+</svg>

@@ -1,0 +1,32 @@
+<svg width="390" height="120" viewBox="0 0 390 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main notch shape: 1px shallower -->
+  <path d="
+    M130,0
+    H260
+    V12
+    C260,27 240,32 220,32
+    H170
+    C150,32 130,27 130,12
+    Z
+  " fill="black"/>
+
+  <!-- Vertical lines painted black -->
+  <line x1="130" y1="0" x2="130" y2="12" stroke="black" stroke-width="2"/>
+  <line x1="260" y1="0" x2="260" y2="12" stroke="black" stroke-width="2"/>
+
+  <!-- Top-left outward curve -->
+  <path d="
+    M130,0
+    H115
+    A15,15 0 0,1 130,15
+    Z
+  " fill="black"/>
+
+  <!-- Top-right outward curve -->
+  <path d="
+    M260,0
+    H275
+    A15,15 0 0,0 260,15
+    Z
+  " fill="black"/>
+</svg>

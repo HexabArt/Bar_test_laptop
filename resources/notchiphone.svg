@@ -1,0 +1,28 @@
+<svg width="390" height="120" viewBox="0 0 390 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Main notch shape -->
+  <path d="
+    M130,0
+    H260
+    V65
+    C260,85 240,95 220,95
+    H170
+    C150,95 130,85 130,65
+    Z
+  " fill="black"/>
+  
+  <!-- Top-left outward curve -->
+  <path d="
+    M130,0
+    H115
+    A15,15 0 0,1 130,15
+    Z
+  " fill="black"/>
+  
+  <!-- Top-right outward curve (mirrored) -->
+  <path d="
+    M260,0
+    H275
+    A15,15 0 0,0 260,15
+    Z
+  " fill="black"/>
+</svg>
