@@ -13,6 +13,7 @@ export function Brightness() {
     setMaxValue(parseInt(max.trim()))
   }).catch(e => console.error("Failed to get max brightness:", e))
 
+  //hey
   // Get current brightness level and normalize it (0-1)
   createPoll(0, 100, async () => { //100 es la frecuencia de actualización en ms
     try {
